@@ -1,0 +1,334 @@
+{
+    "customer_details": [
+        {
+            "first_name": "Martin",
+            "last_name": "Lewis",
+            "userEmail": "lewis_848933@example.com",
+            "phone_number": "8483690736",
+            "occupation": "Scientist",
+            "gender": "Female",
+            "password": "s8q9yw$Z",
+            "confirm_password": "s8q9yw$Z"
+        },
+        {
+            "first_name": "Laurie",
+            "last_name": "Mitchell",
+            "userEmail": "mitchell_626718@example.com",
+            "phone_number": "2433547506",
+            "occupation": "Doctor",
+            "gender": "Male",
+            "password": "0#bDQDFe",
+            "confirm_password": "0#bDQDFe"
+        },
+        {
+            "first_name": "Jennifer",
+            "last_name": "Randall",
+            "userEmail": "randall_221681@example.com",
+            "phone_number": "2498239676",
+            "occupation": "Scientist",
+            "gender": "Female",
+            "password": "zycv%6Et",
+            "confirm_password": "zycv%6Et"
+        },
+        {
+            "first_name": "Richard",
+            "last_name": "Scott",
+            "userEmail": "scott_943867@example.com",
+            "phone_number": "4457022065",
+            "occupation": "Doctor",
+            "gender": "Male",
+            "password": "Bfz9@c8E",
+            "confirm_password": "Bfz9@c8E"
+        },
+        {
+            "first_name": "Lauren",
+            "last_name": "Weaver",
+            "userEmail": "weaver_6248@example.com",
+            "phone_number": "8381241886",
+            "occupation": "Scientist",
+            "gender": "Female",
+            "password": "98t$DmV0",
+            "confirm_password": "98t$DmV0"
+        },
+        {
+            "first_name": "Brian",
+            "last_name": "Martinez",
+            "userEmail": "martinez_206913@example.com",
+            "phone_number": "2246879976",
+            "occupation": "Engineer",
+            "gender": "Male",
+            "password": "@FKX19zc",
+            "confirm_password": "@FKX19zc"
+        },
+        {
+            "first_name": "Victoria",
+            "last_name": "Myers",
+            "userEmail": "myers_226929@example.com",
+            "phone_number": "9303107253",
+            "occupation": "Student",
+            "gender": "Male",
+            "password": "Tp#2CdQW",
+            "confirm_password": "Tp#2CdQW"
+        },
+        {
+            "first_name": "Stephanie",
+            "last_name": "Brown",
+            "userEmail": "brown_275794@example.com",
+            "phone_number": "2790788122",
+            "occupation": "Doctor",
+            "gender": "Female",
+            "password": "WyTa7$Uo",
+            "confirm_password": "WyTa7$Uo"
+        },
+        {
+            "first_name": "William",
+            "last_name": "Martinez",
+            "userEmail": "martinez_651775@example.com",
+            "phone_number": "4024747708",
+            "occupation": "Scientist",
+            "gender": "Male",
+            "password": "wntFE4*j",
+            "confirm_password": "wntFE4*j"
+        },
+        {
+            "first_name": "John",
+            "last_name": "Wilkinson",
+            "userEmail": "wilkinson_316006@example.com",
+            "phone_number": "3783256644",
+            "occupation": "Doctor",
+            "gender": "Male",
+            "password": "CUND@q5C",
+            "confirm_password": "CUND@q5C"
+        },
+        {
+            "first_name": "Andrea",
+            "last_name": "Fitzpatrick",
+            "userEmail": "fitzpatrick_978933@example.com",
+            "phone_number": "4106320014",
+            "occupation": "Engineer",
+            "gender": "Female",
+            "password": "F#5feOXV",
+            "confirm_password": "F#5feOXV"
+        },
+        {
+            "first_name": "Connie",
+            "last_name": "Adkins",
+            "userEmail": "adkins_307520@example.com",
+            "phone_number": "4671167590",
+            "occupation": "Doctor",
+            "gender": "Male",
+            "password": "jASx40C!",
+            "confirm_password": "jASx40C!"
+        },
+        {
+            "first_name": "Mark",
+            "last_name": "Moore",
+            "userEmail": "moore_495794@example.com",
+            "phone_number": "1733511706",
+            "occupation": "Doctor",
+            "gender": "Female",
+            "password": "Gq#R5Xf1",
+            "confirm_password": "Gq#R5Xf1"
+        },
+        {
+            "first_name": "Robin",
+            "last_name": "Gonzalez",
+            "userEmail": "gonzalez_600104@example.com",
+            "phone_number": "6670522407",
+            "occupation": "Doctor",
+            "gender": "Male",
+            "password": "cmrO5g$H",
+            "confirm_password": "cmrO5g$H"
+        },
+        {
+            "first_name": "Wesley",
+            "last_name": "Taylor",
+            "userEmail": "taylor_814753@example.com",
+            "phone_number": "4695087926",
+            "occupation": "Engineer",
+            "gender": "Female",
+            "password": "REP&mB0q",
+            "confirm_password": "REP&mB0q"
+        },
+        {
+            "first_name": "Grant",
+            "last_name": "Robbins",
+            "userEmail": "robbins_590170@example.com",
+            "phone_number": "9421071002",
+            "occupation": "Doctor",
+            "gender": "Female",
+            "password": "3juG&gec",
+            "confirm_password": "3juG&gec"
+        },
+        {
+            "first_name": "Deborah",
+            "last_name": "Avila",
+            "userEmail": "avila_844130@example.com",
+            "phone_number": "4180075159",
+            "occupation": "Engineer",
+            "gender": "Female",
+            "password": "92lWBE$j",
+            "confirm_password": "92lWBE$j"
+        },
+        {
+            "first_name": "Melinda",
+            "last_name": "Small",
+            "userEmail": "small_852517@example.com",
+            "phone_number": "2538263365",
+            "occupation": "Engineer",
+            "gender": "Female",
+            "password": "Z%K6d3gN",
+            "confirm_password": "Z%K6d3gN"
+        },
+        {
+            "first_name": "Jeremy",
+            "last_name": "Ashley",
+            "userEmail": "ashley_731138@example.com",
+            "phone_number": "6151208279",
+            "occupation": "Doctor",
+            "gender": "Male",
+            "password": "nWr1TC#l",
+            "confirm_password": "nWr1TC#l"
+        },
+        {
+            "first_name": "Christopher",
+            "last_name": "Sanford",
+            "userEmail": "sanford_233890@example.com",
+            "phone_number": "4432214567",
+            "occupation": "Doctor",
+            "gender": "Female",
+            "password": "W*cWA5d6",
+            "confirm_password": "W*cWA5d6"
+        },
+        {
+            "first_name": "Ryan",
+            "last_name": "Harrington",
+            "userEmail": "harrington_29709@example.com",
+            "phone_number": "6317556110",
+            "occupation": "Doctor",
+            "gender": "Female",
+            "password": "J1%WaimG",
+            "confirm_password": "J1%WaimG"
+        },
+        {
+            "first_name": "Michael",
+            "last_name": "Potts",
+            "userEmail": "potts_436374@example.com",
+            "phone_number": "7940887292",
+            "occupation": "Engineer",
+            "gender": "Female",
+            "password": "9a!&Icnl",
+            "confirm_password": "9a!&Icnl"
+        },
+        {
+            "first_name": "Scott",
+            "last_name": "Bryant",
+            "userEmail": "bryant_384579@example.com",
+            "phone_number": "1517816672",
+            "occupation": "Student",
+            "gender": "Male",
+            "password": "#tt8YZiY",
+            "confirm_password": "#tt8YZiY"
+        },
+        {
+            "first_name": "Ana",
+            "last_name": "Hines",
+            "userEmail": "hines_836822@example.com",
+            "phone_number": "9855305487",
+            "occupation": "Student",
+            "gender": "Male",
+            "password": "AuebJ96^",
+            "confirm_password": "AuebJ96^"
+        },
+        {
+            "first_name": "Andrea",
+            "last_name": "Stark",
+            "userEmail": "stark_519255@example.com",
+            "phone_number": "5440802445",
+            "occupation": "Doctor",
+            "gender": "Female",
+            "password": "qeAem50@",
+            "confirm_password": "qeAem50@"
+        },
+        {
+            "first_name": "Rodney",
+            "last_name": "Matthews",
+            "userEmail": "matthews_78393@example.com",
+            "phone_number": "1358113891",
+            "occupation": "Scientist",
+            "gender": "Male",
+            "password": "b^AUO3kE",
+            "confirm_password": "b^AUO3kE"
+        },
+        {
+            "first_name": "Amy",
+            "last_name": "Branch",
+            "userEmail": "branch_515722@example.com",
+            "phone_number": "9776858095",
+            "occupation": "Student",
+            "gender": "Female",
+            "password": "Bw6QvQN#",
+            "confirm_password": "Bw6QvQN#"
+        },
+        {
+            "first_name": "Gina",
+            "last_name": "Henry",
+            "userEmail": "henry_542376@example.com",
+            "phone_number": "6909327147",
+            "occupation": "Doctor",
+            "gender": "Female",
+            "password": "!I7%zode",
+            "confirm_password": "!I7%zode"
+        },
+        {
+            "first_name": "Jessica",
+            "last_name": "Cummings",
+            "userEmail": "cummings_483321@example.com",
+            "phone_number": "5910524390",
+            "occupation": "Engineer",
+            "gender": "Female",
+            "password": "w$62ptJ4",
+            "confirm_password": "w$62ptJ4"
+        },
+        {
+            "first_name": "Jamie",
+            "last_name": "Boyer",
+            "userEmail": "boyer_310804@example.com",
+            "phone_number": "3158827776",
+            "occupation": "Student",
+            "gender": "Male",
+            "password": "1iAnO^LI",
+            "confirm_password": "1iAnO^LI"
+        },
+        {
+            "first_name": "Darrell",
+            "last_name": "Richardson",
+            "userEmail": "richardson_447200@example.com",
+            "phone_number": "6783926258",
+            "occupation": "Doctor",
+            "gender": "Female",
+            "password": "1$ZwmtFx",
+            "confirm_password": "1$ZwmtFx"
+        },
+        {
+            "first_name": "Christy",
+            "last_name": "Reynolds",
+            "userEmail": "reynolds_735835@example.com",
+            "phone_number": "7704320465",
+            "occupation": "Student",
+            "gender": "Male",
+            "password": "*MB5IZvk",
+            "confirm_password": "*MB5IZvk"
+        },
+        {
+            "first_name": "Todd",
+            "last_name": "Vasquez",
+            "userEmail": "vasquez_46739@example.com",
+            "phone_number": "7501716700",
+            "occupation": "Scientist",
+            "gender": "Female",
+            "password": "3Uu0Vud@",
+            "confirm_password": "3Uu0Vud@"
+        }
+    ]
+}
