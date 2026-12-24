@@ -3,7 +3,7 @@ import xml.etree.ElementTree as ET
 import requests
 
 def main():
-    report_path = "reports/junit-results.xml"
+    report_path = "junit-results.xml"
     jira_email = os.environ["JIRA_EMAIL"]
     jira_token = os.environ["JIRA_API_TOKEN"]
     build_url = os.environ["BUILD_URL"]
