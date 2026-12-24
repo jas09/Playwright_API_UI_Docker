@@ -6,7 +6,7 @@ from Utils.Registration_data_generator import generate_user_data, save_customerD
 
 # python -m pytest test_framework_web_api_with_registration_browser_context.py --browser_name chrome --url_key Registration -v -n 5 --reruns 2 --tracing on --html=report.html
 
-
+@pytest.mark.regression
 @pytest.mark.parametrize("user_index", range(10))
 def test_e2e_web_api(playwright: Playwright, user_index, browserInstance):
 

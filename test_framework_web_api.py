@@ -12,6 +12,7 @@ with open('Data/user_credentials.json') as f:
     test_data = json.load(f)
     user_credentials_list = test_data['user_credentials']
 
+@pytest.mark.smoke
 @pytest.mark.parametrize('user_credentials',user_credentials_list)
 def test_e2e_web_api(playwright:Playwright,user_credentials,browserInstance):
 
