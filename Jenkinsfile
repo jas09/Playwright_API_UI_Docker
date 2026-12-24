@@ -78,10 +78,14 @@ pipeline {
                     env.TEST_SUITE = 'all'
 
                     // Identify requested suite from commit message
-                    def matcher = (commitMessage =~ /(?i)\[(smoke|sanity|regression|all)\]/)
 
-                    if (matcher.find()) {
-                        env.TEST_SUITE = matcher.group(1).toLowerCase()
+                    def suiteMatch = commitMessage.find(/(?i)\[(smoke|sanity|regression|all)\]/)
+
+                    if (suiteMatch) {
+                        env.TEST_SUITE = suiteMatch
+                            .replace('[', '')
+                            .replace(']', '')
+                            .toLowerCase()
                     }
 
                     echo "Selected Test Suite: ${env.TEST_SUITE}"
@@ -183,11 +187,13 @@ pipeline {
 
                 echo "Commit Message for Jira: ${commitMessage}"
 
-                def jiraMatcher = commitMessage =~ /\b([A-Z][A-Z0-9]*-\d+)\b/
+                // Extract Jira issue key as a String (no Matcher object retained)
+                def jiraIssueKey = commitMessage.find(
+                    /\b[A-Z][A-Z0-9]*-\d+\b/)
 
-                if (jiraMatcher.find()) {
+                if (jiraIssueKey) {
 
-                    env.JIRA_ISSUE_KEY = jiraMatcher.group(1).toUpperCase()
+                    env.JIRA_ISSUE_KEY = jiraIssueKey.toUpperCase()
 
                     echo "Detected Jira Issue: ${env.JIRA_ISSUE_KEY}"
 
@@ -208,7 +214,7 @@ pipeline {
                     fileExists('scripts/post_jira_results.py')
                 ) {
 
-                    echo "Posting test execution results to Jira issue ${env.JIRA_ISSUE_KEY}..."
+                    echo "Posting test execution results to Jira: ${env.JIRA_ISSUE_KEY}..."
 
                     withCredentials([
                         usernamePassword(
