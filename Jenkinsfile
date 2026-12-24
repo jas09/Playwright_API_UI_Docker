@@ -54,6 +54,8 @@ pipeline {
                         --browser_name chromium ^
                         --url_key Login ^
                         --headless ^
+                        -v ^
+                        -n 5 ^
                         --reruns 2 ^
                         --alluredir=allure-results ^
                         --junitxml=junit-results.xml
